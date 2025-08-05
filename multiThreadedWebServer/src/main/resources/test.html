@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page - Multi-Threaded Web Server</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Extra styles specific for this page */
+        .success {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .back-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .back-link a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        .back-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Test Page</h1>
+        
+        <div class="success">
+            <strong>✅ Success!</strong> This test page is being served correctly by the multi-threaded web server.
+        </div>
+        
+        <p>This page demonstrates that the server can handle multiple HTML files and serve them with proper MIME types.</p>
+        
+        <h2>What this proves:</h2>
+        <ul>
+            <li>The server can serve multiple HTML pages</li>
+            <li>MIME type detection works correctly</li>
+            <li>File routing is working properly</li>
+            <li>Multi-threading is handling concurrent requests</li>
+        </ul>
+        
+        <div class="back-link">
+            <a href="/">← Back to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>

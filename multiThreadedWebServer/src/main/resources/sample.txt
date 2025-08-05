@@ -1,0 +1,15 @@
+Este es un archivo de texto de ejemplo servido por el servidor web multihilo.
+
+Características demostradas:
+- Servir archivos de texto con el tipo MIME adecuado (text/plain)
+- Cálculo del encabezado Content-Length
+- Formato correcto de respuesta HTTP
+
+El servidor puede manejar varios tipos de archivos incluyendo:
+- Archivos HTML (text/html)
+- Archivos de texto (text/plain)
+- Archivos CSS (text/css)
+- Archivos JavaScript (application/javascript)
+- Archivos de imagen (image/jpeg, image/gif, image/png)
+
+Este archivo está siendo servido con el encabezado Content-Type correcto y codificación adecuada.

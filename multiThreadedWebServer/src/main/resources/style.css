@@ -1,0 +1,61 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 24px;
+    background-color: #e8f5e9;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #fffde7;
+    padding: 36px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(44, 62, 80, 0.13);
+}
+
+h1 {
+    color: #2e7d32;
+    text-align: center;
+    border-bottom: 2px solid #00bcd4;
+    padding-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.test-section {
+    margin: 24px 0;
+    padding: 18px;
+    background: #e3f2fd;
+    border-left: 5px solid #00bcd4;
+    border-radius: 7px;
+}
+
+.success-message {
+    background: #c8e6c9;
+    color: #256029;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+.error-message {
+    background: #ffccbc;
+    color: #b71c1c;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+/* Custom style for links */
+a {
+    color: #0288d1;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #00695c;
+    text-decoration: underline;
+}

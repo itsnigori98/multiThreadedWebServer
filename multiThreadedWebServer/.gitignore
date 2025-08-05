@@ -1,0 +1,19 @@
+# Archivos de clases compilados
+*.class
+
+# Carpeta de salida de Maven
+/target/
+
+# Archivos de paquetes
+*.jar
+*.war
+*.ear
+
+# Archivos de configuración de IDE
+.idea/
+*.iml
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
